@@ -13,7 +13,7 @@ R CMD build .
 R CMD install conos*.tar.gz
 ```
 
-When installing from source, the R package (with the associated C++ code) must compile locally. If you are an OS X user, it's highly likely that you're using the `gcc` and `clang` built by Xcode. This results in some frustration for users trying to install Conos. For instance, Apple explicitly disabled OpenMP support in compilers that they ship in Xcode:
+When installing from source, the R package (with the associated C++ code) must compile locally. If you are an OS X user, it's highly likely that you're using the `gcc` and `clang` built by Xcode. This results in some frustration for users trying to install conos. For instance, Apple explicitly disabled OpenMP support in compilers that they ship in Xcode:
 
 ```
 $ clang -c test_omp.c -fopenmp
@@ -67,4 +67,4 @@ FLIBS=-L$(GCCBASE)/lib/gcc/9/ -lm
 
 (If you do not have a `~/.R/Makevars` file, make one with `mkdir .R; touch Makevars`.)
 
-Once Conos is available via CRAN, Mac OS users will be able to install the binary and avoid these complications. Until then, this solution should allow users to install Conos on Mac OS. 
+Once conos is available via CRAN, Mac OS users will be able to install the binary and avoid these complications. Until then, this solution should allow users to install conos on Mac OS. 
