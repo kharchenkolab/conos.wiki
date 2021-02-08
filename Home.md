@@ -1,1 +1,1 @@
-* [Installing Conos on Mac OS](https://github.com/kharchenkolab/conos/wiki/Installing-Conos-for-Mac-OS)
+* [Installing conos on Mac OS](https://github.com/kharchenkolab/conos/wiki/Installing-conos-for-Mac-OS)
