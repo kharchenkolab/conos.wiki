@@ -1,4 +1,14 @@
-Conos is currently not found on CRAN. Therefore, users must install the package from source, either using 
+The package conos is [currently on CRAN](https://cran.r-project.org/web/packages/conos/index.html). We recommend that Mac OS users install via the binaries provided there, using the command:
+
+```
+install.packages('conos')
+```
+
+This is the way we would recommend users install `conos`. 
+
+*********************
+
+Before pagoda2 was on CRAN, users had to install the package from source, either using 
 
 ```
 devtools::install_github('kharchenkolab/conos')
