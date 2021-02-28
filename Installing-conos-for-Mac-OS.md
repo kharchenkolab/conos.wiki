@@ -1,4 +1,4 @@
-The package conos is [currently on CRAN](https://cran.r-project.org/web/packages/conos/index.html). We recommend that Mac OS users install via the binaries provided there, using the command:
+The package conos is [currently on CRAN](https://CRAN.R-project.org/package=conos). We recommend that Mac OS users install via the binaries provided there, using the command:
 
 ```
 install.packages('conos')
