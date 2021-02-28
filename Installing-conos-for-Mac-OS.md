@@ -8,7 +8,7 @@ This is the way we would recommend users install `conos`.
 
 *********************
 
-Before pagoda2 was on CRAN, users had to install the package from source, either using 
+Before conos was on CRAN, users had to install the package from source, either using 
 
 ```
 devtools::install_github('kharchenkolab/conos')
