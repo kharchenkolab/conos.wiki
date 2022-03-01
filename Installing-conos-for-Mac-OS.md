@@ -6,6 +6,9 @@ install.packages('conos')
 
 This is the way we would recommend users install `conos`. 
 
+Note: If you are still running into the error `Library not loaded: @rpath/igraph.so`, please check the instructions here: https://github.com/kharchenkolab/leidenAlg/wiki/Installing-leidenAlg-for-Mac-OS
+
+
 *********************
 
 Before conos was on CRAN, users had to install the package from source, either using 
